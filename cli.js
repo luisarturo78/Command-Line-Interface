@@ -92,7 +92,7 @@ program
 
         program
             .command('init')
-            .description('Inicializada la estructura base para un nuevo proyecto de infraestructura')
+            .description('Inicializa la estructura base para un nuevo proyecto de infraestructura')
             .action(async () => {
                 console.log(chalk.blue.bold('\n Preparando el terreno para un nuevo proyecto...\n'));
 
